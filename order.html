@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Agyemang Casper Adu-Gyamfi">
+  <meta name="description" content="Order bread, pastries and cakes from Sunrise Bakery for pickup in Accra.">
+  <title>Order | Sunrise Bakery</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Sunrise Bakery logo, a bun on a plate" width="36" height="36">
+        <span>Sunrise Bakery</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Our bakes</a></li>
+          <li><a href="order.html" aria-current="page">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container form-wrap">
+        <h1>Order for pickup</h1>
+        <p class="lead">Fill in the form and we will call to confirm. Pay when you collect.</p>
+
+        <form id="orderForm" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <p class="error" id="nameError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="024 000 0000">
+            <p class="error" id="phoneError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="item">What would you like?</label>
+            <select id="item" name="item">
+              <option value="" data-price="0">Choose a bake</option>
+              <option value="Sugar bread" data-price="12">Sugar bread (GH₵ 12)</option>
+              <option value="Butter bread" data-price="15">Butter bread (GH₵ 15)</option>
+              <option value="Whole wheat loaf" data-price="18">Whole wheat loaf (GH₵ 18)</option>
+              <option value="Meat pie" data-price="10">Meat pie (GH₵ 10)</option>
+              <option value="Doughnut" data-price="5">Doughnut (GH₵ 5)</option>
+              <option value="Chocolate cake slice" data-price="18">Chocolate cake slice (GH₵ 18)</option>
+            </select>
+            <p class="error" id="itemError" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label for="quantity">How many?</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="50" value="1">
+            <p class="error" id="quantityError" aria-live="polite"></p>
+          </div>
+
+          <p class="total">Estimated total: <strong id="total">GH₵ 0</strong></p>
+
+          <button type="submit" class="btn">Place order</button>
+          <p class="success" id="formSuccess" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Sunrise Bakery, Accra, Ghana.</p>
+      <p>Open Monday to Saturday, 6:00 am to 7:00 pm. Call 024 000 0000.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

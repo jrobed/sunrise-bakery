@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Agyemang Casper Adu-Gyamfi">
+  <meta name="description" content="Breads, pastries and cakes at Sunrise Bakery in Accra.">
+  <title>Our bakes | Sunrise Bakery</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Sunrise Bakery logo, a bun on a plate" width="36" height="36">
+        <span>Sunrise Bakery</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html" aria-current="page">Our bakes</a></li>
+          <li><a href="order.html">Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1>Our bakes</h1>
+        <p class="lead">Choose a type to filter the list. Prices are samples: change them in this file.</p>
+
+        <div class="filters" role="group" aria-label="Filter bakes by type">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="bread">Bread</button>
+          <button class="filter-btn" data-filter="pastry">Pastries</button>
+          <button class="filter-btn" data-filter="cake">Cakes</button>
+        </div>
+
+        <div class="grid">
+          <article class="card item" data-type="bread">
+            <p class="tag">Bread</p>
+            <h3>Sugar bread</h3>
+            <p>Soft and lightly sweet. A Ghanaian favourite.</p>
+            <p class="price">GH₵ 12</p>
+          </article>
+          <article class="card item" data-type="bread">
+            <p class="tag">Bread</p>
+            <h3>Butter bread</h3>
+            <p>Rich, golden and good with tea.</p>
+            <p class="price">GH₵ 15</p>
+          </article>
+          <article class="card item" data-type="bread">
+            <p class="tag">Bread</p>
+            <h3>Whole wheat loaf</h3>
+            <p>Dense, filling and baked without added sugar.</p>
+            <p class="price">GH₵ 18</p>
+          </article>
+          <article class="card item" data-type="pastry">
+            <p class="tag">Pastry</p>
+            <h3>Meat pie</h3>
+            <p>Flaky pastry with seasoned minced beef.</p>
+            <p class="price">GH₵ 10</p>
+          </article>
+          <article class="card item" data-type="pastry">
+            <p class="tag">Pastry</p>
+            <h3>Doughnut</h3>
+            <p>Fried fresh and rolled in sugar.</p>
+            <p class="price">GH₵ 5</p>
+          </article>
+          <article class="card item" data-type="cake">
+            <p class="tag">Cake</p>
+            <h3>Chocolate cake slice</h3>
+            <p>Moist chocolate sponge with a smooth topping.</p>
+            <p class="price">GH₵ 18</p>
+          </article>
+        </div>
+
+        <p id="emptyMessage" class="empty" hidden>Nothing here yet. Check back soon.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Sunrise Bakery, Accra, Ghana.</p>
+      <p>Open Monday to Saturday, 6:00 am to 7:00 pm. Call 024 000 0000.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
